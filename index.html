@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vídeos da pasta Downloads</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Meus Vídeos (Downloads)</h1>
+      <div class="actions">
+        <button id="chooseDirBtn" class="primary">Selecionar pasta Vídeos</button>
+        <button id="refreshBtn" class="secondary" title="Recarregar listagem">Atualizar</button>
+        <button id="clearAccessBtn" class="danger" title="Esquecer acesso à pasta">Esquecer acesso</button>
+      </div>
+      <p id="status" class="status">Nenhuma pasta selecionada ainda.</p>
+    </header>
+
+    <main>
+      <section id="supportNotice" class="notice" hidden>
+        <strong>Seu navegador/forma de abertura não permite leitura direta da pasta.</strong>
+        <br/>
+        Use o seletor abaixo para escolher a pasta manualmente. Ao adicionar novos vídeos, você pode reabrir/atualizar a página e selecionar a pasta novamente.
+      </section>
+
+      <div class="dir-picker" id="dirPickerWrapper" hidden>
+        <label class="file-label">
+          <input type="file" id="dirInput" webkitdirectory directory multiple />
+          <span>Escolher pasta de vídeos…</span>
+        </label>
+      </div>
+
+      <section>
+        <div id="videoGrid" class="grid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <small>
+        Dica: Em Chrome/Edge, ao escolher a pasta Vídeos uma vez, o acesso pode ser lembrado.
+        Sem autoplay; abra apenas os que quiser.
+      </small>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
